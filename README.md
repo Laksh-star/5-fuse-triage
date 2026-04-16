@@ -19,7 +19,6 @@ The shortest fuse gets handled first. Each output is designed to identify the ac
 - [`cfo-triage-lite.skill`](./cfo-triage-lite.skill): Packaged one-click install for Claude users
 - [`skill/SKILL.md`](./skill/SKILL.md): Readable source version of the skill
 - [`skill/references/triage-playbooks-lite.md`](./skill/references/triage-playbooks-lite.md): All five triage playbooks
-- [`integration/AI-PRACTICE-COMPANION.md`](./integration/AI-PRACTICE-COMPANION.md): Guide for embedding 5-Fuse Triage into a chatbot or AI assistant
 
 ## Repository Layout
 
@@ -28,19 +27,16 @@ The shortest fuse gets handled first. Each output is designed to identify the ac
 ├── README.md
 ├── LICENSE
 ├── cfo-triage-lite.skill
-├── skill/
+└── skill/
 │   ├── SKILL.md
 │   └── references/
 │       └── triage-playbooks-lite.md
-└── integration/
-    └── AI-PRACTICE-COMPANION.md
 ```
 
 ## Who This Is For
 
 - Founders or operators who need a fast crisis-triage lens
 - Advisors who want a reusable 5-Fuse workflow
-- Teams embedding financial triage into a chatbot, assistant, or intake flow
 
 ## Framework Context
 
