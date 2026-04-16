@@ -14,7 +14,7 @@ The framework classifies business distress across five crisis types:
 
 The shortest fuse gets handled first. Each output is designed to identify the active fuse, assign a Fuse Score, isolate The One Thing, and sequence actions across this week, this month, and this quarter.
 
-![5-Fuse Triage article hero image](https://cdn-images-1.medium.com/v2/resize:fit:1408/1*uUgB5myXBSIsaxLwSwHS0A.png)
+![5-Fuse Triage infographic](./assets/5-fuse-infographic.svg)
 
 ## Framework Article
 
@@ -33,6 +33,8 @@ The shortest fuse gets handled first. Each output is designed to identify the ac
 5-fuse-triage/
 ├── README.md
 ├── LICENSE
+├── assets/
+│   └── 5-fuse-infographic.svg
 ├── cfo-triage-lite.skill
 └── skill/
 │   ├── SKILL.md
