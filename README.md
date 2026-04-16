@@ -22,6 +22,14 @@ The shortest fuse gets handled first. Each output is designed to identify the ac
 
 ![5-Fuse Triage infographic](./assets/5-fuse-infographic.svg)
 
+## Worked Example
+
+- **Situation:** A Hyderabad services SME has 18 days of cash, fixed costs of ₹12L a month, one client contributing 42% of revenue is signaling a pause, and loan EMIs are still being serviced but tightening monthly flexibility.
+- **Fuse Scores:** **Fuse 1: Liquidity = RED**; **Fuse 3: Revenue Cliff = RED**; **Fuse 2: Solvency = AMBER**.
+- **The Shortest Fuse Rule:** Fuse 1 is handled first because payroll, vendor commitments, and immediate cash failure will hit before the client loss fully works through the P&L.
+- **The One Thing:** Collect the single largest overdue receivable or draw unused CC/OD capacity this week to extend runway immediately.
+- **90-Day Direction:** **This Week** extend cash runway by 2-4 weeks; **This Month** negotiate a phased reduction or replacement plan for the at-risk client; **This Quarter** reduce concentration so no single client can relight Fuse 3 this easily.
+
 ## What You Can Use Here
 
 - [`cfo-triage-lite.skill`](./cfo-triage-lite.skill): Packaged one-click install for Claude users
