@@ -14,6 +14,13 @@ The framework classifies business distress across five crisis types:
 
 The shortest fuse gets handled first. Each output is designed to identify the active fuse, assign a Fuse Score, isolate The One Thing, and sequence actions across this week, this month, and this quarter.
 
+![5-Fuse Triage article hero image](https://cdn-images-1.medium.com/v2/resize:fit:1408/1*uUgB5myXBSIsaxLwSwHS0A.png)
+
+## Framework Article
+
+- [Read on Medium](https://medium.com/@LakshmiNarayana_U/your-business-has-five-fuses-do-you-know-which-one-is-burning-0d0da7d53048)
+- [Free friend link](https://medium.com/@LakshmiNarayana_U/your-business-has-five-fuses-do-you-know-which-one-is-burning-0d0da7d53048?sk=ea373c119faf91cd92f3512e0aaa939e)
+
 ## What’s In This Repo
 
 - [`cfo-triage-lite.skill`](./cfo-triage-lite.skill): Packaged one-click install for Claude users
@@ -40,7 +47,7 @@ The shortest fuse gets handled first. Each output is designed to identify the ac
 
 ## Framework Context
 
-Read the article introducing the model: [Your Business Has Five Fuses. Do You Know Which One Is Burning?](https://medium.com/@LakshmiNarayana_U)
+Read the article introducing the model in the links above.
 
 The full advisory layer beyond triage includes the DB Health Score, The One Number, and DB Fiscal Architecture. This repository contains the community triage layer only.
 
